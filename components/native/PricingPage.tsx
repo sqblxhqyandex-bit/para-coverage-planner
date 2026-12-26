@@ -41,7 +41,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
         <PageHead h1={c.h1} lede={c.heroText} />
         <section className="pcp-section pcp-plans-section" id="plans">
           <div className="pcp-container">
-            <div className="pcp-plan-grid">
+            <div className="pcp-plans">
               {TIERS.map((tier) => (
                 <article
                   className={`pcp-plan pcp-plan-${tier.id}`}
