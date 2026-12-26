@@ -21,6 +21,12 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-5355bccf-d23-para-coverage-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_5355bccf-d23"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "para-coverage-planner-production"
+database_id = "04145221-2904-4cd5-8d6d-38d0f9c0ed92"
 
 [env.preview]
 name = "para-coverage-planner-preview"
@@ -41,6 +47,12 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-5355bccf-d23-para-coverage-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_5355bccf-d23"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "para-coverage-planner-preview"
+database_id = "c25d8ef8-23b6-41ea-a79c-27d24b1751af"
 
 [env.production]
 name = "para-coverage-planner"
@@ -61,3 +73,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-5355bccf-d23-para-coverage-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_5355bccf-d23"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "para-coverage-planner-production"
+database_id = "04145221-2904-4cd5-8d6d-38d0f9c0ed92"

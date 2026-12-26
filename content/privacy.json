@@ -50,6 +50,11 @@
       "id": "deleting-your-data",
       "title": "Deleting your data",
       "body": "An unsigned check leaves nothing on the site to delete. Clear this browser's site data and the pasted grid, the printed substitute plan and any local settings are gone. For a saved account, name the grid, version or account you want removed through the [contact page](/contact/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
