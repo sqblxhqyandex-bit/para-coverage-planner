@@ -1,0 +1,65 @@
+{
+  "title": "Contact | Para Coverage Planner",
+  "description": "Message the person who runs Para Coverage Planner through the form on this page about a wrong result, a missing feature, a billing question or a deletion request.",
+  "h1": "Contact",
+  "heroText": "A message left in the form on this page reaches the person who runs Para Coverage Planner, and a reply goes to the address you give. Say what you were checking and what went wrong.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Most messages are about a result that looks wrong, a feature that is missing, a plan or a payment, or a request to delete stored data.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Send the grid you used, the coverage requirement you expected to hold, and the minutes the checker reported. Keep the line numbers and staff aliases so the output can be matched line by line."
+        },
+        {
+          "title": "A feature you need",
+          "body": "Describe the weekly staff grid and the step you cannot finish, and say what the checker printed instead."
+        },
+        {
+          "title": "A plan or a charge",
+          "body": "Give the email on the account and the date of the charge. The [refund and cancellation page](/refund/) answers the common questions first."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Name the saved grid, saved version or account to remove. An unsigned check leaves nothing to delete, because it runs in your browser; the [privacy page](/privacy/) says what stays on your device."
+        }
+      ]
+    },
+    {
+      "id": "what-this-site-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "Para Coverage Planner is an independent site run by its owner, not a school district or a software vendor. It cannot give legal advice, interpret a district's requirements, or look up an individual student or family.",
+      "items": [
+        {
+          "title": "No student or family cases",
+          "body": "This is a coverage tool for staff schedules. Questions about one student's plan or placement belong with that student's school."
+        },
+        {
+          "title": "No district policy interpretation",
+          "body": "The checker reports double bookings, break conflicts and uncovered minutes against the grid you paste. Whether that meets a regulation is a question for your district."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Para Coverage Planner",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

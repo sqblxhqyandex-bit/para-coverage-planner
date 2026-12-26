@@ -1,0 +1,68 @@
+{
+  "title": "Cookies | Para Coverage Planner",
+  "description": "Para Coverage Planner sets no advertising or analytics cookies. Your browser stores the grid you paste and a sign-in session, and checkout pages set their own cookies.",
+  "h1": "Cookies",
+  "heroText": "This site sets no advertising or analytics cookies. The only things kept in a browser are the ones that let a pasted grid be checked and let saved grids be listed after you sign in.",
+  "ctas": [
+    {
+      "label": "Read how the check works",
+      "href": "/about/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-stored",
+      "title": "What is stored in your browser",
+      "body": "The checker keeps the grid and the last result on your device so a reload does not lose your work, and keeps a sign-in token after you sign in. Both are first-party storage set by this site; neither is shared with an advertiser.",
+      "items": [
+        {
+          "title": "The grid and its result",
+          "body": "Held in browser storage on your own device. Clearing site data removes it, and nothing is sent to a server for an unsigned check. The [privacy page](/privacy/) says what the checker reads."
+        },
+        {
+          "title": "Sign-in session",
+          "body": "Set only after you sign in, so saved grids and versions can be listed on this device."
+        }
+      ]
+    },
+    {
+      "id": "payment-pages",
+      "title": "Payment and checkout",
+      "body": "The payment provider's pages set their own cookies to complete a purchase and prevent fraud. Those cookies come from the provider and are used while you are on its checkout; see the provider's cookie notice for details."
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Choosing what is stored",
+      "body": "Most browsers let you review or clear cookies and site data. Clearing them removes the saved grid from this browser; it does not cancel a paid plan, which is managed from your account.",
+      "items": [
+        {
+          "title": "Clearing site data",
+          "body": "Removes the grid, its result and the sign-in token for this browser. Saved grids in your account stay where they are until you delete them."
+        },
+        {
+          "title": "Your account",
+          "body": "A paid plan is managed from your account. The [terms of use](/terms/) cover the rest of the agreement."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Para Coverage Planner",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Cookies",
+        "item": "https://site.example/cookies/"
+      }
+    ]
+  }
+}

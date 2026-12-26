@@ -1,0 +1,176 @@
+{
+  "title": "Plans and Pricing | Para Coverage Planner",
+  "description": "Plus is $6.99 a month or $69 a year; Studio is $14.99 a month or $149 a year. The schedule check is free, and both plans keep more grids and versions.",
+  "h1": "Pricing for the schedule checker",
+  "heroText": "The plans are for the coordinator who keeps several weekly staff grids, comes back to a past version while a vacancy is open, or prints more than one substitute plan in a run. The check itself is free; a paid plan holds more of what it produces.",
+  "ctas": [
+    {
+      "label": "Start the free schedule check",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "The plans",
+      "body": "Each plan is sold monthly or yearly, with the same allowances in both periods.",
+      "items": [
+        {
+          "title": "Plus",
+          "body": "$2.99 your first month, then $6.99/month. New customers only. 5 saved grids, 20 saved versions, 10 absence scenarios saved and 5 batch print grids per run."
+        },
+        {
+          "title": "Plus, yearly",
+          "body": "$5.75 a month, billed $69 yearly. Save 17% against the monthly plan. 5 saved grids, 20 saved versions, 10 absence scenarios saved and 5 batch print grids per run."
+        },
+        {
+          "title": "Studio",
+          "body": "$14.99 a month. 25 saved grids, 100 saved versions, 50 absence scenarios saved and 25 batch print grids per run."
+        },
+        {
+          "title": "Studio, yearly",
+          "body": "$12.42 a month, billed $149 yearly. Save 17% against the monthly plan. 25 saved grids, 100 saved versions, 50 absence scenarios saved and 25 batch print grids per run."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What differs between the plans",
+      "body": "The four choices share one checker and differ only in what they keep.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "Plan",
+          "Billing",
+          "Saved grids",
+          "Saved versions",
+          "Absence scenarios saved",
+          "Batch print grids per run"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Plus",
+              "Monthly",
+              "5",
+              "20",
+              "10",
+              "5"
+            ],
+            "status": "working",
+            "recordKey": "plan-plus-monthly",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Plus",
+              "Yearly",
+              "5",
+              "20",
+              "10",
+              "5"
+            ],
+            "status": "working",
+            "recordKey": "plan-plus-yearly",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Studio",
+              "Monthly",
+              "25",
+              "100",
+              "50",
+              "25"
+            ],
+            "status": "working",
+            "recordKey": "plan-studio-monthly",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Studio",
+              "Yearly",
+              "25",
+              "100",
+              "50",
+              "25"
+            ],
+            "status": "working",
+            "recordKey": "plan-studio-yearly",
+            "observedAt": "2026-12-26"
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Cards are charged at checkout, and the [refund and cancellation page](/refund/) sets out the policy in full."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When is the first month charged?",
+      "answer": "When you start a plan, that plan's price is charged on the day. The next charge falls one month or one year later, on the same date, until you cancel."
+    },
+    {
+      "question": "Does the first-month offer renew at the same price?",
+      "answer": "No. It covers a new Plus customer's first month only. The following month is charged at $6.99, and the plan stays at that price until you cancel or change plans."
+    },
+    {
+      "question": "How do I cancel or change plans?",
+      "answer": "Cancel or switch from your account. Cancelling keeps the plan to the end of the period you already paid for; a switch to another plan takes effect at the next billing date."
+    },
+    {
+      "question": "What happens to my saved grids if I stop paying?",
+      "answer": "They stay in your account and can be read again if you resubscribe. The [terms of use](/terms/) cover the rest of the agreement."
+    },
+    {
+      "question": "What if a charge looks wrong?",
+      "answer": "Report it through the [contact page](/contact/) with the date and the email on the account. Duplicate and mistaken charges are refunded in full."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Para Coverage Planner plan",
+    "description": "Monthly or yearly plans for the Para Coverage Planner schedule checker: Plus at $6.99 a month or $69 a year, and Studio at $14.99 a month or $149 a year.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Plus",
+        "price": "6.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Plus, yearly",
+        "price": "69",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio",
+        "price": "14.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "Offer",
+        "name": "Studio, yearly",
+        "price": "149",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://site.example/pricing/"
+      }
+    ]
+  }
+}

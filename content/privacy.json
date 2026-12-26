@@ -1,0 +1,73 @@
+{
+  "title": "Privacy and Local Processing | Para Coverage Planner",
+  "description": "The staff grid you paste is read in your browser, nothing is uploaded, and the checker never asks for student details. How the site handles your data.",
+  "h1": "Privacy and local processing",
+  "heroText": "A staff schedule names real people at work, so the tool reads your grid in your own browser. Nothing you paste is uploaded, and no student details are needed for a coverage check.",
+  "ctas": [
+    {
+      "label": "Read how the check works",
+      "href": "/about/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-stays-on-your-device",
+      "title": "What stays on your device",
+      "body": "The weekly staff grid and the coverage requirements you paste are read by code running in this browser tab. The line numbers are taken as written, and the double bookings, break conflicts and uncovered minutes are worked out on the spot. Nothing about the grid leaves the device for that work."
+    },
+    {
+      "id": "no-student-details",
+      "title": "No student details",
+      "body": "A coverage check needs staff aliases, shift lines, coverage slots and required coverage in staff-minutes, and nothing that identifies a student. Use initials or codes for the adults in the grid; the demo grid shows the level of detail this expects.",
+      "items": [
+        {
+          "title": "You choose the names",
+          "body": "Staff aliases you are comfortable pasting work fine. The grid is read exactly as typed, so a nickname does as well as a legal name."
+        },
+        {
+          "title": "No student fields exist",
+          "body": "The checker never asks for a student name, ID or disability label. A coverage slot is a time range plus a staffing level, and that is all a slot carries."
+        }
+      ]
+    },
+    {
+      "id": "accounts-and-payments",
+      "title": "Accounts and payments",
+      "body": "If you sign in and keep saved grids, they are stored in the site's own database so they can be listed on your next visit. A paid plan is handled by the payment provider, which receives the billing details you type on its checkout; the site never sees a full card number.",
+      "items": [
+        {
+          "title": "What a saved account holds",
+          "body": "Saved grids and saved versions, and the absence scenarios you have kept. Deleting one of them is described below."
+        },
+        {
+          "title": "What the site adds if you subscribe",
+          "body": "A receipt reference and the date your plan renews. Prices and periods are on the [plans and pricing page](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "deleting-your-data",
+      "title": "Deleting your data",
+      "body": "An unsigned check leaves nothing on the site to delete. Clear this browser's site data and the pasted grid, the printed substitute plan and any local settings are gone. For a saved account, name the grid, version or account you want removed through the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Para Coverage Planner",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy and local processing",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

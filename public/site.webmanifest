@@ -1,0 +1,16 @@
+{
+  "name": "Para Coverage Planner",
+  "short_name": "Para Coverage Planner",
+  "description": "Paste an anonymized weekly staff grid and coverage slots to flag double bookings, break conflicts and uncovered minutes, then print a one-page substitute plan.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#11302c",
+  "theme_color": "#11302c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
