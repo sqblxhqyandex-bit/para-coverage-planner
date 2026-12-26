@@ -1,3 +1,6 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 import type { Route, SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteEvents } from "@/components/SiteEvents";
@@ -16,7 +19,8 @@ export type ChromeProps = { config: SiteConfig; currentPath?: string | Route };
 
 export function SiteHeader({ config, currentPath = "/" }: ChromeProps) {
   const t = uiStringsFor(config.language);
-  const here = norm(currentPath);
+  const pathname = usePathname();
+  const here = norm(pathname || currentPath);
   const nav = config.nav ?? [];
   const logo = config.brandLogo || "/brand/logo.svg";
   return (

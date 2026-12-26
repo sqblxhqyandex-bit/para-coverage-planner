@@ -6,7 +6,8 @@ import { uiStringsFor } from "@/lib/ui-strings";
 // Pricing: the three tiers side by side first, both billing periods stated on
 // each card so the monthly and annual price are always in the HTML, then the
 // approved sections (one carries the comparison table), the FAQ and the way
-// back into the planner. Checkout links appear only when public sales are on.
+// back into the planner. The site launches free first: paid cards carry no buy
+// control, only the approved "nothing to pay today" note.
 
 type Tier = {
   id: string;
@@ -33,7 +34,6 @@ function money(n: number): string {
 export function PricingPage({ route, content, config }: NativeRouteProps) {
   const c = content as unknown as Record<string, any>;
   const t = uiStringsFor(config.language);
-  const salesOn = Boolean(config.publicSalesAllowed);
   return (
     <>
       <SiteHeader config={config} currentPath={route} />
@@ -88,18 +88,6 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                   {tier.id === "free" ? (
                     <a className="ss-primary primary pcp-plan-cta" href="/#tool">
                       {t.ctaFreePlan}
-                    </a>
-                  ) : salesOn ? (
-                    <a
-                      className="ss-primary primary pcp-plan-cta"
-                      href={`/api/pay/checkout?plan=${tier.id}&period=monthly`}
-                      data-shipsite-checkout=""
-                      data-product={tier.id}
-                      data-shipsite-cta=""
-                      data-shipsite-moment="page"
-                      data-shipsite-offer={`${tier.id}-intro`}
-                    >
-                      {tier.name}
                     </a>
                   ) : (
                     <p className="pcp-plan-note">{t.ctaNoteFree}</p>
