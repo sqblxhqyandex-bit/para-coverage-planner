@@ -1,0 +1,45 @@
+{
+  "title": "Terms of Use | Para Coverage Planner",
+  "description": "The terms for using Para Coverage Planner: what the schedule check does, what it does not promise, and who stands behind the site.",
+  "h1": "Terms of use",
+  "heroText": "These terms say what you can expect from Para Coverage Planner and what it does not promise. Using the site means accepting them; how your data is handled is on the [privacy page](/privacy/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "independent-site",
+      "title": "An independent site",
+      "body": "Para Coverage Planner is an independent site run by its owner and is not a school district, a software vendor or a consultant. It is not affiliated with, and does not speak for, any district, school or education publisher."
+    },
+    {
+      "id": "what-the-check-does",
+      "title": "What the check does",
+      "body": "The tool reads a weekly staff grid you paste and reports double bookings, break conflicts and uncovered minutes, then prints a substitute plan. It is a planning aid for the person who assigns paraprofessional staff.",
+      "items": [
+        {
+          "title": "Sharing a plan",
+          "body": "Replace any staff alias that identifies a person before you share a plan, and keep the line numbers intact so a reader can match the plan to the grid. The substitute plan is laid out for letter paper, one page per scenario."
+        }
+      ]
+    },
+    {
+      "id": "no-warranty-and-liability",
+      "title": "No warranty and liability",
+      "body": "The site is provided as is, without any warranty that a result is complete or that a substitute plan covers every minute at your school. The owner is not liable for a decision made with a result, for lost time or for any indirect loss, and where a law limits these exclusions they apply only to the extent the law allows.",
+      "items": [
+        {
+          "title": "Using a result",
+          "body": "A printed substitute plan is a working draft. The owner does not review it and does not check the grid it came from."
+        },
+        {
+          "title": "Availability changes",
+          "body": "The owner may change what a plan includes or stop offering a feature. Paid periods already charged are handled under the [refund page](/refund/)."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-questions",
+      "title": "Changes and questions",
+      "body": "The owner may change these terms as the site changes, and the version posted on this page is the current one. Questions about the terms go through the [contact page](/contact/)."
+    }
+  ]
+}

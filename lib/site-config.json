@@ -1,0 +1,1021 @@
+{
+  "title": "Paraprofessional Schedule Maker | Para Coverage Planner",
+  "description": "Paste an anonymized weekly staff grid and coverage slots to flag double bookings, break conflicts and uncovered minutes, then print a one-page substitute plan.",
+  "brandName": "Para Coverage Planner",
+  "domain": "para-coverage-planner.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Paraprofessional Schedule Maker | Para Coverage Planner",
+      "description": "Paste an anonymized weekly staff grid and coverage slots to flag double bookings, break conflicts and uncovered minutes, then print a one-page substitute plan.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Schedule Maker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:f45dbc305e7a3c53d5e784e9dc84b10d35d131b59ee211cdc47f48d7695647f4",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Plans and Pricing | Para Coverage Planner",
+      "description": "Plus is $6.99 a month or $69 a year; Studio is $14.99 a month or $149 a year. The schedule check is free, and both plans keep more grids and versions.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "9cc97371fb4b221677eb0715b67fed7b4ece90ad03b12e1a8beaf5fedc12b9b9",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:ed6ceddb050e0c293982fcea9d1bd7c3c3551b04b107f8016cd2c42910b313a7",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "How the Coverage Check Works | Para Coverage Planner",
+      "description": "The steps the tool takes on a weekly grid, the four things it leaves out by choice, and who runs Para Coverage Planner.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d5b2d5754b3e2e447400e973847ec5eade6ae829c8eb938f1edcd25aa778294a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:b16db4a41ca0fd08d04cfb78168f14dd505916219734c0c17899954d5bf3377e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy and Local Processing | Para Coverage Planner",
+      "description": "The staff grid you paste is read in your browser, nothing is uploaded, and the checker never asks for student details. How the site handles your data.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7f68d94fdccf47cf9aafb16265956402fa9369d744eb1cb9e8be14e44015b099",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8aeb47c14a2e675dbdd91f6bc1f13b89ed94a495d05392a1880dc0b2cb5d9ed3",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact | Para Coverage Planner",
+      "description": "Message the person who runs Para Coverage Planner through the form on this page about a wrong result, a missing feature, a billing question or a deletion request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact | Para Coverage Planner",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "00404f73c4fc362a40d23008031c3844d8b7a419dbc1a2afad37eb437c344285",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:c9684859f23940e0c031c0c61a4fd546ba8e6fc31a92536805c0a27643871965",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | Para Coverage Planner",
+      "description": "The terms for using Para Coverage Planner: what the schedule check does, what it does not promise, and who stands behind the site.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use | Para Coverage Planner",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b5f2339aade7a4755f40f1ae60bee66f1d880302be4531e76d4288928d888efc",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c2db59e3cb5fa2e597037bdf0f6d298295b9b68c3b5520d978b120da8afbf2f0",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies | Para Coverage Planner",
+      "description": "Para Coverage Planner sets no advertising or analytics cookies. Your browser stores the grid you paste and a sign-in session, and checkout pages set their own cookies.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies | Para Coverage Planner",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3be02cd23e8b7e6a5cc17076bdd7e13717e8bd9b2bd3f369d43579f80d43d804",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ad494c89bf6563a78631c63fe0c7c8295a933bf47c2fdc0e06e22c867a5f16cc",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund and Cancellation | Para Coverage Planner",
+      "description": "How to cancel a Para Coverage Planner plan, how the first-month offer and yearly plans are charged, and how to ask about a refund or a charge that looks wrong.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refund and Cancellation | Para Coverage Planner",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c136477e0f8d34d3849cae7ccd71c905195b0e62ead63d5c8596ce4929d8a652",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7dd7c32a58cec2885d8e6c1db3bb49236f0e2f2732dcd5655411b18a772e4c53",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Schedule Maker",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#11302c",
+    "surface": "#1b4640",
+    "text": "#f0f5ef",
+    "accent": "#f2c14e",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "Single-column tool-first page: a committed pine field, one c",
+    "navigationModel": "One header row, three links grouped close (Schedule Maker, P",
+    "heroComposition": "Full-bleed pine field, one compact Literata H1 directly abov",
+    "radiusFamily": "10px on fields, buttons and rail blocks; 18px on the tool fr",
+    "buttonGeometry": "One flat gold fill, 48px tall, 10px corners, sentence-case l",
+    "surfaceTreatment": "The ground is #11302C; the tool frame and cards sit one to t",
+    "backgroundTexture": "None: the pine field is flat. The only pattern-like element",
+    "dataDisplay": "Results are short sentence lines with tabular figures, minut",
+    "iconLanguage": "No icon set. Three 10px square marks only: mint covered, gol",
+    "sectionSequence": [
+      "tool-stage-h1-frame",
+      "input-format",
+      "read-the-results",
+      "absence-and-print-with-the-one-photo",
+      "limits-and-privacy",
+      "faq",
+      "closing-action-back-to-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The coverage rail draws day by day from left to right and it",
+      "Pressing the primary button dips it 1px and returns it at on",
+      "Choosing an absent day or alias fades the substitute lines i"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 82,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#11302c",
+      "surface": "#1b4640",
+      "text": "#f0f5ef",
+      "accent": "#f2c14e",
+      "secondary": "#7fd6be",
+      "gradient": {
+        "angle": 180,
+        "from": "#2c4130",
+        "to": "#555c36"
+      },
+      "font": "'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "headingFont": "'Literata', Georgia, serif"
+    },
+    "variantDefaults": {
+      "hero": "Tool stage: one compact Literata H1 over the tool frame, not",
+      "prose": "On a page without a photo the section's H2 stands in the lef",
+      "cards": "Tone-step panels on the pine field, no outlines, one gold bu",
+      "faq": "Collapsed accordion: question line, answer opens beneath it,"
+    },
+    "aestheticDirection": "pine field, highlighter gap",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
+      },
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0.06,
+      "motion": {
+        "duration": 0.7,
+        "distance": 0.8,
+        "ease": "cubic-bezier(0.2,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "The gap shows up before the bell.",
+      "lede": "Paste the weekly staff grid you already keep and see every double booking, break conflict and uncovered minute in your browser."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "tool stage: one compact Literata H1 sitting directly on the",
+          "label": "Paraprofessional schedule maker",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "paste-first frame: Weekly staff grid and Coverage slots fiel",
+          "label": "Weekly grid coverage check",
+          "capability": "coverage-check"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "two-column section on the full container: H2 in the left qua",
+                  "source": "input-format"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "two-column section on the full container: H2 in the left qua",
+                  "source": "read-the-results"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "prose column paired with the section photo at its right, hea",
+                  "source": "absence-and-print"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "wide 16:9 photo, 14px corners, caption under it"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "two-column section on the full container: H2 in the left qua",
+                  "source": "limits-and-privacy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "collapsed accordion, question on one line, answer opens bene",
+          "label": "Questions about the check"
+        },
+        {
+          "type": "actions",
+          "variant": "one closing action in the tool's own verb, an in-page link t",
+          "label": "Check my weekly grid"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "compact page head on the pine field, left-aligned, no image",
+            "label": "Pricing opening: headline and one line on who the plans are for"
+          },
+          {
+            "type": "cards",
+            "variant": "billing switch above the cards open on monthly; two plan car",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "one comparison table with grouped rows and the Plus column t",
+            "source": "comparison"
+          },
+          {
+            "type": "prose",
+            "variant": "one short line on charging, renewal and the refund page link",
+            "source": "faq"
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed billing questions, same accordion as the home",
+            "label": "Billing questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "page head with one quiet link into the tool",
+            "label": "About opening: what this site is and who it serves"
+          },
+          {
+            "type": "steps",
+            "variant": "three numbered steps in reading order, number at text size,",
+            "source": "how-a-result-is-made"
+          },
+          {
+            "type": "prose",
+            "variant": "reading column, list items with bold lead and one line",
+            "source": "what-it-leaves-out"
+          },
+          {
+            "type": "prose",
+            "variant": "reading column closing on what the site is for, contact link",
+            "source": "who-runs-it"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "legal document, one reading column, section heading plus pro",
+            "source": "what-stays-on-your-device"
+          },
+          {
+            "type": "prose",
+            "source": "no-student-details"
+          },
+          {
+            "type": "prose",
+            "source": "accounts-and-payments"
+          },
+          {
+            "type": "prose",
+            "source": "deleting-your-data"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "page head plus what to send, one reading column",
+            "source": "what-to-write-about"
+          },
+          {
+            "type": "prose",
+            "variant": "short list under the form, what this site cannot help with",
+            "source": "what-this-site-cannot-help-with"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "legal document, one reading column",
+            "source": "independent-site"
+          },
+          {
+            "type": "prose",
+            "source": "what-the-check-does"
+          },
+          {
+            "type": "prose",
+            "source": "no-warranty-and-liability"
+          },
+          {
+            "type": "prose",
+            "source": "changes-and-questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "legal document, one reading column",
+            "source": "what-is-stored"
+          },
+          {
+            "type": "prose",
+            "source": "payment-pages"
+          },
+          {
+            "type": "prose",
+            "source": "controlling-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "variant": "legal document, one reading column",
+            "source": "cancelling"
+          },
+          {
+            "type": "prose",
+            "source": "refunds"
+          },
+          {
+            "type": "prose",
+            "source": "after-a-cancel-or-refund"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "coverage-check",
+      "title": "Weekly staff grid coverage check",
+      "jtbd": "Read two pasted blocks — a weekly staff grid with a header row (day, start, end, alias, duty, room) and coverage slots (day, start, end, slot) — split each day into clock minutes, and report: each alias assigned to two overlapping non-break",
+      "inputs": [
+        {
+          "id": "grid",
+          "kind": "text",
+          "label": "Weekly staff grid",
+          "placeholder": "day start end alias duty room",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "an anonymized weekly grid of 2-8 paraprofessional aliases, 15-60 rows, pasted from a spreadsheet as tab- or comma-separated text with a header row"
+          }
+        },
+        {
+          "id": "coverage",
+          "kind": "text",
+          "label": "Coverage slots",
+          "placeholder": "day start end slot",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "5-30 required coverage slots, one per row, in the same tab- or comma-separated form"
+          }
+        },
+        {
+          "id": "absent-day",
+          "kind": "select",
+          "label": "Absent day",
+          "options": [
+            {
+              "value": "Mon",
+              "label": "Mon"
+            },
+            {
+              "value": "Tue",
+              "label": "Tue"
+            },
+            {
+              "value": "Wed",
+              "label": "Wed"
+            },
+            {
+              "value": "Thu",
+              "label": "Thu"
+            },
+            {
+              "value": "Fri",
+              "label": "Fri"
+            }
+          ]
+        },
+        {
+          "id": "absent-alias",
+          "kind": "text",
+          "label": "Absent alias",
+          "placeholder": "P2"
+        }
+      ],
+      "output": {
+        "label": "Coverage check result",
+        "description": "A result panel inside the same frame. Summary lines 'Double bookings: N', 'Break conflicts: N', 'Uncovered minutes: N' describing the grid as pasted. Double-booking and break-conflict lines in the for"
+      },
+      "acceptance": [
+        {
+          "id": "double-booking",
+          "given": {
+            "grid": "day\tstart\tend\talias\tduty\troom\nMon\t8:00\t9:00\tP1\tReading\tRoom 4\nMon\t8:30\t9:30\tP1\tHallway\tHall",
+            "coverage": "day\tstart\tend\tslot\nMon\t8:00\t9:30\tReading station"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Double bookings: 1"
+            },
+            {
+              "kind": "contains",
+              "value": "P1, Mon 8:30-9:00, 30 min"
+            },
+            {
+              "kind": "contains",
+              "value": "Uncovered minutes: 30"
+            },
+            {
+              "kind": "contains",
+              "value": "Mon 8:30-9:00, 30 min"
+            }
+          ]
+        },
+        {
+          "id": "back-to-back-is-clean",
+          "given": {
+            "grid": "day\tstart\tend\talias\tduty\troom\nMon\t8:00\t9:20\tP1\tReading\tRoom 4\nMon\t9:20\t10:00\tP1\tMath\tRoom 7",
+            "coverage": "day\tstart\tend\tslot\nMon\t8:00\t10:00\tReading station"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Double bookings: 0"
+            },
+            {
+              "kind": "contains",
+              "value": "Uncovered minutes: 0"
+            },
+            {
+              "kind": "contains",
+              "value": "P1: 120 staff-minutes"
+            }
+          ]
+        },
+        {
+          "id": "break-over-a-slot",
+          "given": {
+            "grid": "day\tstart\tend\talias\tduty\troom\nMon\t8:00\t10:00\tP1\tReading\tRoom 4\nMon\t9:30\t9:50\tP1\tBreak\tStaffroom",
+            "coverage": "day\tstart\tend\tslot\nMon\t8:00\t10:00\tReading station"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Break conflicts: 1"
+            },
+            {
+              "kind": "contains",
+              "value": "P1, Mon 9:30-9:50, 20 min"
+            },
+            {
+              "kind": "contains",
+              "value": "Uncovered minutes: 20"
+            }
+          ]
+        },
+        {
+          "id": "unreadable-row-partial",
+          "given": {
+            "grid": "day\tstart\tend\talias\tduty\troom\nMon\t8:00\t9:00\tP1\tReading\tRoom 4\nMon\t8\tpast\tP2\tMath\tRoom 7\nTue\t9:00\t10:00\tP3\tReading\tRoom 4",
+            "coverage": "day\tstart\tend\tslot\nMon\t8:00\t9:00\tMath station"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Line 3"
+            },
+            {
+              "kind": "contains",
+              "value": "Double bookings: 0"
+            },
+            {
+              "kind": "contains",
+              "value": "Uncovered minutes: 0"
+            }
+          ]
+        },
+        {
+          "id": "one-absent-aide",
+          "given": {
+            "grid": "day\tstart\tend\talias\tduty\troom\nMon\t8:00\t9:00\tP1\tReading\tRoom 4\nMon\t8:00\t10:00\tP2\tMath\tRoom 7",
+            "coverage": "day\tstart\tend\tslot\nMon\t8:00\t10:00\tReading station",
+            "absent-day": "Mon",
+            "absent-alias": "P2"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Substitute: P1, Mon 9:00-10:00"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Still uncovered:"
+            },
+            {
+              "kind": "contains",
+              "value": "Uncovered minutes: 0"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Parsing, the minute-by-minute check, the absence simulation and printing run entirely in the visitor's browser tab; the pasted grid and slots are never sent to a server."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "text-transform"
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "8de810783dd398972e4d101f4b115d5b11dc5ac54350c0fc983c03d4d40f1337",
+  "assetPlan": [
+    {
+      "path": "/images/marked-up-schedule.jpg",
+      "subject": "A coordinator's hands marking a printed weekly staff schedule on a desk in morning light",
+      "purpose": "",
+      "alt": "Hands marking a printed weekly schedule lying on a desk beside a pen",
+      "source": "https://images.pexels.com/photos/41350858/pexels-photo-41350858.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/hand-in-glove-writing-date-on-calendar-close-up-41350858/",
+      "license": "pexels-license",
+      "attribution": "Jahra Tasfia Reza via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "absence-and-print",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set inside the absence-and-print section beside its prose, cut to a wide band with 14px corners and a caption in muted small text beneath; the pine field stays",
+      "shape": "wide 16:9 band, 14px corners",
+      "caption": "A printed weekly schedule marked up by hand: the sheet a substitute reads when an aide calls out."
+    },
+    {
+      "path": "/images/entities/plan-plus-monthly.svg",
+      "subject": "Plus",
+      "purpose": "",
+      "alt": "Plus",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-plus-monthly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-plus-yearly.svg",
+      "subject": "Plus",
+      "purpose": "",
+      "alt": "Plus",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-plus-yearly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-studio-monthly.svg",
+      "subject": "Studio",
+      "purpose": "",
+      "alt": "Studio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-studio-monthly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-studio-yearly.svg",
+      "subject": "Studio",
+      "purpose": "",
+      "alt": "Studio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-studio-yearly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#11302C;--surface:#1B4640;--surface-alt:#163B36;--text:#F0F5EF;--muted:#B9CCC6;--line:#2E5C55;--line-strong:#6F948C;--accent:#F2C14E;--accent-hover:#E3AE33;--accent-press:#C9972A;--accent-quiet:#C4A050;--on-accent:#16211E;--secondary:#7FD6BE;--track:#0C2421;--radius:18px;--radius-control:10px;--heading-font:'Literata',Georgia,'Times New Roman',serif;--body-font:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif}\nhtml,body{background:#11302C;color:#F0F5EF;font-family:var(--body-font);font-variant-numeric:tabular-nums lining-nums}\nh1,h2,h3{font-family:var(--heading-font);font-weight:600;letter-spacing:-0.015em;color:#F0F5EF}\nh1{text-wrap:balance}p{text-wrap:pretty}\n.ss-hero{background:#11302C}\n.ss-tool{background:#1B4640;border-radius:18px;padding:28px;box-shadow:none}\n.ss-tool-part+.ss-tool-part{margin-top:20px}\n.ss-field-label{font-size:14px;font-weight:600;color:#F0F5EF}\n.ss-field-control textarea,.ss-field-control input,.ss-field-control select{background:#163B36;color:#F0F5EF;border:1.5px solid #6F948C;border-radius:10px;padding:12px 14px;font-family:var(--body-font);font-size:15px;line-height:1.6;transition:border-color .15s ease,box-shadow .15s ease}\n.ss-field-control ::placeholder{color:#8FA9A3}\n.ss-field-control textarea:hover,.ss-field-control input:hover{border-color:#8FB3AC}\n.ss-field-control textarea:focus-visible,.ss-field-control input:focus-visible,.ss-field-control select:focus-visible{outline:3px solid #F2C14E;outline-offset:2px;border-color:#F2C14E}\n.ss-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:10px;background:#F2C14E;color:#16211E;font-family:var(--body-font);font-size:16px;font-weight:700;letter-spacing:0;cursor:pointer;transition:background-color .15s ease,transform .08s ease}\n.ss-primary:hover{background:#E3AE33}\n.ss-primary:active{background:#C9972A;transform:translateY(1px)}\n.ss-primary:focus-visible{outline:3px solid #F0F5EF;outline-offset:3px}\n.ss-primary[aria-disabled=\"true\"]{background:#C4A050;color:#2E3222;cursor:not-allowed;transform:none}\n.ss-primary[aria-disabled=\"true\"]:hover{background:#C4A050}\n.ss-secondary{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:#163B36;color:#F0F5EF;font-weight:600;text-decoration:underline;text-underline-offset:3px;border:1.5px solid #6F948C}\n.ss-secondary:hover{background:#1F5148;border-color:#8FB3AC}\n.ss-secondary:active{background:#0F2A26}\n.ss-secondary:focus-visible{outline:3px solid #F2C14E;outline-offset:2px}\na:focus-visible{outline:3px solid #F2C14E;outline-offset:2px}\n.ss-tool-more summary{cursor:pointer;color:#B9CCC6;font-size:14px;padding:10px 0}\n.ss-tool-more summary:hover{color:#F0F5EF}\n.ss-result{margin-top:24px;padding-top:20px;background:#163B36;border-radius:14px;padding:20px}\n.ss-summary{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline}\n.ss-counts{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px;color:#B9CCC6;font-size:14px}\n.ss-counts li{white-space:nowrap}\n.ss-rail{display:grid;gap:8px;margin-top:16px}\n.ss-rail-row{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center}\n.ss-rail-day{font-weight:600;font-size:14px}\n.ss-rail-track{display:flex;gap:2px;height:26px;background:#0C2421;border-radius:7px;padding:3px}\n.ss-block{flex:var(--span,10);border-radius:5px}\n.ss-block-cover{background:#7FD6BE}\n.ss-block-gap{background:#F2C14E}\n.ss-block-break{background:#2E5C55}\n.ss-rail-min{font-size:13px;color:#B9CCC6;white-space:nowrap}\n.ss-findings{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}\n.ss-findings li{display:flex;gap:10px;align-items:baseline;font-size:15px;line-height:1.5;color:#F0F5EF}\n.ss-mark{flex:none;width:10px;height:10px;border-radius:2px;transform:translateY(-1px)}\n.ss-mark-overlap{background:#F2C14E}\n.ss-mark-break{background:#2E5C55}\n.ss-mark-cover{background:#7FD6BE}\n.ss-absence{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:20px}\n.ss-absence label{font-size:14px;color:#B9CCC6;display:grid;gap:6px}\n.ss-plan{margin-top:18px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}\n.ss-section{background:#11302C}\n.ss-section:nth-of-type(even){background:#163B36}\n.ss-hero-intro{color:#DCE8E4;max-width:68ch}\n.ps-key{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;padding:0;margin:14px 0 0;color:#B9CCC6;font-size:14px}\n.ps-key li{display:flex;gap:8px;align-items:center}\n.ps-figure{margin:0}\n.ps-figure img{display:block;border-radius:14px;width:100%;height:auto}\n.ps-figure figcaption{margin-top:10px;font-size:14px;color:#B9CCC6}\n.ss-closing{background:#1B4640;border-radius:18px;padding:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}\n.ss-header{background:#11302C}\n.ss-nav a{color:#F0F5EF;text-decoration:none;padding:10px 12px;border-radius:8px}\n.ss-nav a:hover{background:#1B4640}\n.ss-nav a[aria-current=\"page\"]{color:#F2C14E}\n.ss-signin{color:#16211E;background:#F2C14E;border-radius:10px;padding:10px 16px;font-weight:600;text-decoration:none}\n.ss-signin:hover{background:#E3AE33}\n.ss-footer{background:#0C2421;color:#B9CCC6}\n.ss-footer a{color:#DCE8E4}\n.ps-uncovered{color:#F2C14E;font-weight:700}\n@media (prefers-reduced-motion:reduce){*{transition-duration:0.001ms !important;animation-duration:0.001ms !important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "coverage-check"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Literata:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/marked-up-schedule.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Schedule Maker",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refund and cancellation",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Para Coverage Planner is an independent site run by its owner, not a school district, a software vendor or an affiliate of Para Schedule, ParaFlowTool or Teachers Pay Teachers. The check is arithmetic on the grid you paste, not a compliance record or legal advice.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ],
+    "reviewPricing": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T03:10:08.866Z",
+  "assets": {
+    "/images/marked-up-schedule.jpg": {
+      "path": "/images/marked-up-schedule.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A gloved hand holds a ballpoint pen and writes on a printed paper grid with handwritten numbers in dim light.",
+      "subjectTags": [
+        "gloved hand",
+        "pen",
+        "schedule",
+        "grid",
+        "writing",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "decorative-texture",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-26T03:10:08.866Z",
+      "sourceEtag": "a7dfefdbe5014ace7c735c1bfe383260"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-26T03:10:08.866Z"
+  }
+}

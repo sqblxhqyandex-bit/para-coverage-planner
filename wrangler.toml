@@ -1,0 +1,81 @@
+name = "para-coverage-planner"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-5355bccf-d23-para-coverage-p.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_5355bccf-d23"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "para-coverage-planner-production"
+database_id = "04145221-2904-4cd5-8d6d-38d0f9c0ed92"
+
+[env.preview]
+name = "para-coverage-planner-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-5355bccf-d23-para-coverage-p.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_5355bccf-d23"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "para-coverage-planner-preview"
+database_id = "c25d8ef8-23b6-41ea-a79c-27d24b1751af"
+
+[env.production]
+name = "para-coverage-planner"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-5355bccf-d23-para-coverage-p.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_5355bccf-d23"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "para-coverage-planner-production"
+database_id = "04145221-2904-4cd5-8d6d-38d0f9c0ed92"

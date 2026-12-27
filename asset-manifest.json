@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/marked-up-schedule.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/plan-plus-monthly.svg",
+    "/images/entities/plan-plus-yearly.svg",
+    "/images/entities/plan-studio-monthly.svg",
+    "/images/entities/plan-studio-yearly.svg"
+  ],
+  "missing": []
+}

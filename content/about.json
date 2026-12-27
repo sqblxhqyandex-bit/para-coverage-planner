@@ -1,0 +1,110 @@
+{
+  "title": "How the Coverage Check Works | Para Coverage Planner",
+  "description": "The steps the tool takes on a weekly grid, the four things it leaves out by choice, and who runs Para Coverage Planner.",
+  "h1": "How the coverage check works",
+  "heroText": "Para Coverage Planner is an independent site for the special education coordinator or teacher who keeps the weekly schedule for two to eight paraprofessionals. It reads an anonymized weekly staff grid you already keep and returns the gaps, conflicts and minutes it finds.",
+  "ctas": [
+    {
+      "label": "Check a weekly grid",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-a-result-is-made",
+      "title": "How a result is made",
+      "body": "Three steps turn the two pasted texts into the list of double bookings, break conflicts and uncovered minutes.",
+      "steps": [
+        {
+          "title": "Read the grid",
+          "body": "Each row is broken into an alias, a day, a start time, an end time, a duty and a place, matched by the header names, with a single row that cannot be read reported by its line number."
+        },
+        {
+          "title": "Split the day by minute",
+          "body": "Every clock minute on that day belongs to whichever aliases are on duty at that moment, which is how an overlap and a gap are both found."
+        },
+        {
+          "title": "Lay the requirements over it",
+          "body": "Each coverage requirement is compared minute by minute with who is on duty. Minutes with nobody assigned become uncovered minutes; minutes where one alias appears twice become a double booking."
+        }
+      ]
+    },
+    {
+      "id": "what-it-leaves-out",
+      "title": "What it deliberately leaves out",
+      "body": "The tool checks the grid you already keep, so it reports what is covered and what is not rather than scheduling for you.",
+      "items": [
+        {
+          "title": "No student records",
+          "body": "No student names, service minutes per student or goal data. The check has no field for them and does not try to match students to coverage."
+        },
+        {
+          "title": "No compliance claim",
+          "body": "Nothing here is a legal record or a compliance confirmation. The minute counts are arithmetic you can check by hand."
+        },
+        {
+          "title": "No automatic best fit",
+          "body": "When one aide is absent, the simulation lists the aliases actually free at the uncovered interval and lets you pick. It never decides who should cover."
+        },
+        {
+          "title": "No replacement for your timetable system",
+          "body": "It is not a district-wide master schedule and does not replace a student information system; it reads a grid you hand it."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs this site",
+      "body": "Para Coverage Planner is an independent site run by its owner, and it is not a school district, a software vendor or a consultant.",
+      "items": [
+        {
+          "title": "What the owner decided",
+          "body": "The tool is a browser-local check with no founding team behind it and no school endorsement. [Privacy and local processing](/privacy/) sets out the data boundaries in full."
+        },
+        {
+          "title": "Reach the owner",
+          "body": "Questions about a result, a missing feature or a saved grid go through the message form on the [contact page](/contact/). Include the pasted grid and the result you expected."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/about/#breadcrumbs",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Para Coverage Planner",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://site.example/about/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/about/#page",
+        "url": "https://site.example/about/",
+        "name": "How the Coverage Check Works | Para Coverage Planner",
+        "description": "The steps the tool takes on a weekly grid, the four things it leaves out by choice, and who runs Para Coverage Planner.",
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Para Coverage Planner"
+        }
+      }
+    ]
+  }
+}

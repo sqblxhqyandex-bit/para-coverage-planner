@@ -1,0 +1,50 @@
+{
+  "title": "Refund and Cancellation | Para Coverage Planner",
+  "description": "How to cancel a Para Coverage Planner plan, how the first-month offer and yearly plans are charged, and how to ask about a refund or a charge that looks wrong.",
+  "h1": "Refund and cancellation",
+  "heroText": "A plan can be cancelled from your account at any time. This page says what happens to a charge you have already paid and how to raise one that looks wrong.",
+  "ctas": [
+    {
+      "label": "Write about a charge",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Cancel from your account whenever you like. The plan stays active to the end of the period you already paid for, and no further charge is made after that date. Cancelling by itself does not refund the current period.",
+      "items": [
+        {
+          "title": "What the end of the period means",
+          "body": "Your saved grids, saved versions and absence scenarios stay readable until the period ends, and the account is not erased."
+        },
+        {
+          "title": "What cancelling does to a yearly plan",
+          "body": "The plan runs to the end of the year already paid. You will not be charged for another year."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "Asking for a refund",
+      "body": "A second monthly charge means the plan was never cancelled; that charge is refunded in full. Any other request is considered case by case: write within 14 days of the charge and say why.",
+      "items": [
+        {
+          "title": "Yearly plans",
+          "body": "Ask within 14 days of the yearly charge. After that the plan stays available for the rest of the year unless cancelled first."
+        },
+        {
+          "title": "Monthly plans",
+          "body": "Ask within 14 days of the monthly charge. A month already started is not prorated."
+        }
+      ]
+    },
+    {
+      "id": "after-a-cancel-or-refund",
+      "title": "After a cancel or refund",
+      "body": "Saved grids stay in your account and can be read again if you resubscribe. A refund of the current charge ends the plan on the refund date. Current prices are on the [plans and pricing page](/pricing/) and the rest of the agreement on the [terms of use](/terms/)."
+    }
+  ]
+}
