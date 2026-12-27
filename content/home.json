@@ -20,24 +20,6 @@
       "id": "input-format",
       "title": "What to paste",
       "body": "Paste your existing anonymized weekly staff grid as tab-separated or comma-separated text, plus the coverage requirements you already track, with staff aliases such as P1, P2 and P3 standing in for names.",
-      "items": [
-        {
-          "title": "Columns are matched by header",
-          "body": "Days, start and end times, the alias, the duty and the room are read from your header row, so dragging a column to another position does not break the reading."
-        },
-        {
-          "title": "Bad rows come back with line numbers",
-          "body": "A garbled row is labeled with its line number and the rest of the grid is still checked. Fix that line and paste again."
-        },
-        {
-          "title": "Times as you write them",
-          "body": "8:00 AM, 8:00 or 08:00 all read as the same time, and a cell that mixes formats is reported rather than guessed."
-        },
-        {
-          "title": "Quoted fields and blank lines",
-          "body": "Quoted cells, stray blank lines and the day label repeated down a column are handled the way a spreadsheet exports them."
-        }
-      ],
       "table": {
         "caption": "The two blocks to paste, tab-separated",
         "columns": [
@@ -62,29 +44,7 @@
     {
       "id": "read-the-results",
       "title": "Reading the check",
-      "body": "The check walks every day minute by minute, comparing who is scheduled against what the coverage requirements ask for. Measured against the plans already on the market, Para Schedule's free plan also includes every schedule warning at no charge, as its pricing page states ([Para Schedule pricing](https://paraschedule.com/pricing), read 26 Dec 2026).",
-      "items": [
-        {
-          "title": "Double bookings",
-          "body": "One alias assigned to two places at overlapping times is flagged with the minutes that overlap, so the clash shows as a time range you can act on."
-        },
-        {
-          "title": "Break conflicts",
-          "body": "A break that falls across a required slot is listed as a conflict, and the minutes it cannot cover are counted as missing."
-        },
-        {
-          "title": "Uncovered minutes",
-          "body": "Required time with nobody assigned is reported as uncovered minutes, with the day, start, end and the length of the gap."
-        },
-        {
-          "title": "Back-to-back edges",
-          "body": "A shift ending at 9:20 and the next starting at 9:20 is not an overlap. One minute of overlap is flagged."
-        },
-        {
-          "title": "Staff-minutes",
-          "body": "Staff-minutes counts scheduled time per alias so you can see who carries the load; the coverage check itself counts only time that is actually covered."
-        }
-      ],
+      "body": "The check walks every day minute by minute, comparing who is scheduled against what the coverage requirements ask for. Measured against the plans already on the market, Para Schedule's free plan also includes every schedule warning at no charge, as its pricing page states ([Para Schedule pricing](https://paraschedule.com/pricing), read 26 Dec 2026). The full method, including how each required minute is counted, is on the [how the coverage check works](/about/) page.",
       "table": {
         "caption": "How each finding is written in the result",
         "columns": [
@@ -115,24 +75,6 @@
       "id": "absence-and-print",
       "title": "When an aide is out",
       "body": "Pick the day and the alias of an absent aide and the page redraws a revised copy of the grid, leaving the original you pasted untouched. Substitute scheduling is already sold elsewhere as part of a paid platform that builds the board for you ([ParaFlowTool pricing](https://paraflowtool.com/pricing/), read 26 Dec 2026). Here the revised grid and the one-page substitute plan are free and run in this tab.",
-      "items": [
-        {
-          "title": "Who is free to cover",
-          "body": "The simulation lists the aliases who are actually open at each uncovered interval, puts them over that slot in the revised copy, and shows what is still uncovered."
-        },
-        {
-          "title": "Still short is shown as short",
-          "body": "If nobody is free, the interval stays listed. A covered slot is never counted twice to make the day look complete."
-        },
-        {
-          "title": "One page on letter paper",
-          "body": "The print view puts the substitute plan on one sheet of letter paper: each change with its day and time, the covering alias, and the remaining gap."
-        },
-        {
-          "title": "Overflow is declared",
-          "body": "If the list will not fit that sheet, the page says so before printing rather than dropping changes."
-        }
-      ],
       "table": {
         "caption": "When one alias is absent",
         "columns": [

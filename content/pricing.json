@@ -1,5 +1,5 @@
 {
-  "title": "Plans and Pricing | Para Coverage Planner",
+  "title": "Paraprofessional Scheduling Software Pricing | Para Coverage Planner",
   "description": "Plus is $6.99 a month or $69 a year; Studio is $14.99 a month or $149 a year. The schedule check is free, and both plans keep more grids and versions.",
   "h1": "Pricing for the schedule checker",
   "heroText": "The plans are for the coordinator who keeps several weekly staff grids, comes back to a past version while a vacancy is open, or prints more than one substitute plan in a run. The check itself is free; a paid plan holds more of what it produces.",
@@ -21,10 +21,6 @@
           "body": "Each tier is sold month to month or as a 12-month year, and the yearly price works out 17% less per month."
         },
         {
-          "title": "First month of Plus",
-          "body": "A new Plus customer's first month is discounted; from the second month the Plus monthly price applies."
-        },
-        {
           "title": "What a paid plan adds",
           "body": "Saved grids, saved versions, saved absence scenarios and batch print runs per check. The checker itself is the same on every plan."
         }
@@ -33,7 +29,7 @@
     {
       "id": "comparison",
       "title": "What differs between the plans",
-      "body": "The four choices share one checker and differ only in what they keep.",
+      "body": "Both paid plans share one checker and differ only in what they keep.",
       "table": {
         "caption": "Plan comparison",
         "columns": [
@@ -48,7 +44,7 @@
           {
             "cells": [
               "Plus",
-              "Monthly",
+              "Monthly or yearly",
               "5",
               "20",
               "10",
@@ -60,21 +56,8 @@
           },
           {
             "cells": [
-              "Plus",
-              "Yearly",
-              "5",
-              "20",
-              "10",
-              "5"
-            ],
-            "status": "working",
-            "recordKey": "plan-plus-yearly",
-            "observedAt": "2026-12-26"
-          },
-          {
-            "cells": [
               "Studio",
-              "Monthly",
+              "Monthly or yearly",
               "25",
               "100",
               "50",
@@ -82,19 +65,6 @@
             ],
             "status": "working",
             "recordKey": "plan-studio-monthly",
-            "observedAt": "2026-12-26"
-          },
-          {
-            "cells": [
-              "Studio",
-              "Yearly",
-              "25",
-              "100",
-              "50",
-              "25"
-            ],
-            "status": "working",
-            "recordKey": "plan-studio-yearly",
             "observedAt": "2026-12-26"
           }
         ],
@@ -114,7 +84,7 @@
     },
     {
       "question": "Does the first-month offer renew at the same price?",
-      "answer": "No. It covers a new Plus customer's first month only. The following month is charged at $6.99, and the plan stays at that price until you cancel or change plans."
+      "answer": "No. From the following month the plan is charged at the regular Plus monthly price, and it stays at that price until you cancel or change plans."
     },
     {
       "question": "How do I cancel or change plans?",

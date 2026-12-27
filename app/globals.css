@@ -451,7 +451,7 @@ svg {
 /* ---------- inner page intro (document pages, pricing, about, contact) ---------- */
 
 .pcp-page-head {
-  padding: 44px 0 28px;
+  padding: 56px 0 0;
 }
 
 .pcp-page-head h1 {
@@ -476,7 +476,6 @@ svg {
 .pcp-faq {
   display: grid;
   gap: 10px;
-  max-width: 82ch;
 }
 
 .pcp-faq-item {
@@ -596,6 +595,15 @@ svg {
 
 .pcp-doc-body p:last-child {
   margin-bottom: 0;
+}
+
+.pcp-doc-body a,
+.pcp-body p a,
+.pcp-lede a,
+.pcp-card-body a,
+.pcp-faq-a a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .pcp-doc-body ul {
@@ -1644,8 +1652,10 @@ svg {
 .pcp-step-body { display: block; color: var(--text-muted); }
 .pcp-table-wrap { margin: 20px 0 0; }
 .pcp-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.pcp-table-wrap > .pcp-table { min-width: 34rem; }
 .pcp-table th, .pcp-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .pcp-table th { font-weight: 700; color: var(--text); }
+.pcp-table th:first-child, .pcp-table td:first-child { white-space: nowrap; }
 .pcp-plan-annual { margin: 4px 0 0; font-size: 14px; color: var(--text-muted); }
 .pcp-plan-intro { margin: 6px 0 0; font-size: 14px; font-weight: 600; color: var(--accent); }
 .pcp-plan-note { margin: 12px 0 0; font-size: 14px; color: var(--text-muted); }

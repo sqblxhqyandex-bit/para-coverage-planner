@@ -62,7 +62,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
                   {tier.monthly > 0 && (
                     <>
                       <p className="pcp-plan-annual">
-                        {money(tier.annual)} {t.priceAnnualUnit} &middot; {t.billedAnnuallyNote}
+                        {money(tier.annual)} {t.priceAnnualUnit}
                       </p>
                       {tier.intro && (
                         <p className="pcp-plan-intro">
@@ -102,7 +102,6 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
         <section className="pcp-section ss-section pcp-closing-section">
           <div className="pcp-container">
             <div className="ss-closing">
-              <p className="pcp-closing-line">{t.billedAnnuallyNote}</p>
               <a className="ss-primary primary" href="/#tool">
                 {t.backToTool}
               </a>

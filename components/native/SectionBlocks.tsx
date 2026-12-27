@@ -107,6 +107,7 @@ export function SectionBody({ section }: { section: any }) {
               {itemTitle(it) && <h3 className="pcp-card-title">{itemTitle(it)}</h3>}
               {itemBody(it) && (
                 <p className="pcp-card-body">
+                  {" "}
                   <Inline text={itemBody(it)} />
                 </p>
               )}
@@ -120,6 +121,7 @@ export function SectionBody({ section }: { section: any }) {
             <li key={i} className="pcp-step">
               {itemTitle(s) && <span className="pcp-step-title">{itemTitle(s)}</span>}
               <span className="pcp-step-body">
+                {" "}
                 <Inline text={typeof s === "string" ? s : itemBody(s)} />
               </span>
             </li>
@@ -192,7 +194,11 @@ export function PageHead({
     <section className="pcp-page-head">
       <div className="pcp-container pcp-head-inner">
         <h1 className="pcp-h1">{h1}</h1>
-        {lede && <p className="pcp-lede">{lede}</p>}
+        {lede && (
+          <p className="pcp-lede">
+            <Inline text={lede} />
+          </p>
+        )}
         {meta}
       </div>
     </section>
