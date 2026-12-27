@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import type { Route, SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteEvents } from "@/components/SiteEvents";
+import { AnalyticsTags } from "@/components/AnalyticsTags";
 
 // The site's shared chrome: one pine bar with the coverage-rail mark, the
 // short nav row on desktop and a disclosure menu on phones, and the footer
@@ -64,6 +65,7 @@ export function SiteHeader({ config, currentPath = "/" }: ChromeProps) {
         </details>
       </div>
       <SiteEvents />
+      <AnalyticsTags />
     </header>
   );
 }
